@@ -1,6 +1,9 @@
+// Meme Generator useEffect cleanup function
 import React from "react";
-import ReactDOM from "react-dom/client";
-import App from "./App";
-import "../src/style.css";
-const root = ReactDOM.createRoot(document.getElementById("root"));
-root.render(<App />)
+import ReactDom from "react-dom/client"
+import App from "./App"
+
+const root = ReactDom.createRoot(document.getElementById("root"))
+root.render (
+    <App/>
+)
